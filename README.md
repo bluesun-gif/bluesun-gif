@@ -3,9 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://linkedin.com/in/tanvir-ahmed-sohan-37b225134"><img src="https://img.shields.io/badge/LinkedIn-Tanvir_Ahmed_Sohan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://toolzium.com"><img src="https://img.shields.io/badge/Live_App-toolzium.com-0F172A?style=flat-square" alt="Toolzium" /></a>
-  <a href="https://video.toolzium.com"><img src="https://img.shields.io/badge/AI_Video_Work-video.toolzium.com-1D4ED8?style=flat-square" alt="AI Video Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tanvirahmadsohan/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://video.toolzium.com">AI video work</a> &nbsp;·&nbsp; <a href="https://toolzium.com">Toolzium (live app)</a>
 </p>
 
 **AI engineer who builds whatever a business needs AI to do, end to end.** That means agents that run operations, LLM apps and RAG that cite their sources, computer vision, document AI, workflow automation with APIs and n8n, and AI video production pipelines. I take an idea from a messy real-world process to a tested, deployed system: backend, UI, evaluation, Docker and CI.
@@ -77,4 +75,4 @@ Every flagship repository runs locally, avoids paid lock-in, and publishes the s
 ### Notes
 
 - Looking for my **graduate research & Industrial AI / Operations Research** profile? The archived version is preserved in `README_research.md`.
-- Open to **AI Engineer** and **AI Automation** roles, freelance AI builds for any business, and open-source collaborations — connect on [LinkedIn](https://linkedin.com/in/tanvir-ahmed-sohan-37b225134).
+- Open to **AI Engineer** and **AI Automation** roles, freelance AI builds for any business, and open-source collaborations — connect on [LinkedIn](https://www.linkedin.com/in/tanvirahmadsohan/).
