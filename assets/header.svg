@@ -35,12 +35,12 @@
 
   <!-- Main identity -->
   <text x="44" y="106" class="title">Tanvir Ahmed Sohan</text>
-  <text x="44" y="138" class="sub">AI Engineer — Agents, Workflow Automation, Document AI &amp; Computer Vision</text>
+  <text x="44" y="138" class="sub">AI Engineer — Agents, LLM Apps, Automation, Vision &amp; Generative Media</text>
 
   <!-- Capability pills -->
   <g transform="translate(44, 160)">
     <rect x="0" y="0" width="128" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
-    <text x="16" y="19" class="pill-text">Document AI &amp; OCR</text>
+    <text x="16" y="19" class="pill-text">AI Agents &amp; MCP</text>
 
     <rect x="140" y="0" width="144" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
     <text x="156" y="19" class="pill-text">Agentic RAG + Eval</text>
@@ -49,7 +49,7 @@
     <text x="312" y="19" class="pill-text">YOLO · ByteTrack · ONNX</text>
 
     <rect x="458" y="0" width="146" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
-    <text x="474" y="19" class="pill-text">n8n · Webhooks · MCP</text>
+    <text x="474" y="19" class="pill-text">n8n · APIs · Webhooks</text>
 
     <rect x="616" y="0" width="136" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
     <text x="632" y="19" class="pill-text">Docker · FastAPI · CI</text>
